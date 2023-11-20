@@ -1,2 +1,2 @@
 Welcome to the Aurie wiki!
-[Install Guide here](https://github.com/Archie-osu/Aurie/wiki/Installation-Guide)
+[Install Guide here](https://github.com/AurieFramework/Aurie/wiki/Installation-Guide)

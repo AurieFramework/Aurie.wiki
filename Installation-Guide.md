@@ -10,7 +10,9 @@ Note: You can zoom into the images, they're high resolution.
 ## Setting up on Linux under Wine
 While Aurie is designed as a Windows-only framework, getting it to run under a Linux distribution of your choice is possible, provided you have access to [Wine](https://www.winehq.org/) - there are however multiple caveats and gotchas in such environments:
 - AurieInstaller fails to proxy game executables correctly
-  - While the registry is properly set-up, Wine environments seem to ignore [Image File Execution Options](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/xperf/image-file-execution-options) for any given executable. In order for Aurie to initialize correctly, use the following command line:
+  - While the registry is properly set-up, Wine environments seem to ignore [Image File Execution Options](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/xperf/image-file-execution-options) for any given executable. 
+
+In order for Aurie to initialize correctly, use the following command line:
 ```sh
 $ pwd
 /home/user/Desktop/example_game

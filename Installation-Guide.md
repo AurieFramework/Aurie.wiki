@@ -20,3 +20,5 @@ $ wine ./mods/AurieLoader.exe game.exe --debug
 ```
 Providing the ``--debug`` flag to GameMaker is necessary as of writing. Not including it will cause Aurie to indefinitely wait for the game window, halting any execution.
 
+These steps are derived from ``@ramennnoodle``'s endeavor documented on the Arch Wizards Discord server.
+

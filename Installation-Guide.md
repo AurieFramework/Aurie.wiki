@@ -60,3 +60,5 @@ CC=cl CXX=cl cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_SYSTEM_NAME=Windows
 # Compile with make
 ```
 Provided everything works out, you should find the binaries in the ``x64/Release`` folder in the project repository's root directory.
+
+**Huge thank you to ``@ramennnoodle`` on the Arch Wizards Discord server, who was kind enough to provide these steps for everyone to use.**

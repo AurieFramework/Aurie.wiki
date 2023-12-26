@@ -3,7 +3,7 @@ Retrieves a pointer to an already-created interface.
 ## Syntax
 ```cpp
 AurieStatus ObGetInterface(
-    [in]  const char*          InterfaceName
+    [in]  const char*          InterfaceName,
     [out] AurieInterfaceBase*& Interface
 );
 ```

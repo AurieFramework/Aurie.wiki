@@ -3,8 +3,8 @@ Scans a target module's .text section for an array of bytes, and returns the bas
 ## Syntax
 ```cpp
 size_t MmSigscanModule(
-    [in] const wchar_t*       ModuleName
-    [in] const unsigned char* Pattern
+    [in] const wchar_t*       ModuleName,
+    [in] const unsigned char* Pattern,
     [in] const char*          PatternMask
 );
 ```

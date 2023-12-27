@@ -13,7 +13,7 @@ To view API documentation, see the links below:
   - MmFreeMemory
   - [MmSigscanModule](https://github.com/AurieFramework/Aurie/wiki/API:-MmSigscanModule)
   - MmSigscanRegion
-  - MmCreateHook
+  - [MmCreateHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateHook)
   - MmHookExists
   - MmGetHookTrampoline
   - MmRemoveHook

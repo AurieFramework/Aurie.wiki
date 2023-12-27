@@ -2,7 +2,7 @@ Checks if an module's ``ModulePreinitialize`` function already executed.
 
 ## Syntax
 ```cpp
-bool MdIsImagePreloaded(
+bool MdIsImagePreinitialized(
     [in] AurieModule* Module
 );
 ```

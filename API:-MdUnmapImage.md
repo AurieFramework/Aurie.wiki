@@ -1,4 +1,4 @@
-Unload the 
+Unloads a module from the address space of the current process and removes it from internal data structures.
 
 ## Syntax
 ```cpp

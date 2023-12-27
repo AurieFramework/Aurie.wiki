@@ -12,5 +12,6 @@ bool MdIsImagePreinitialized(
 A pointer to the module whose preloading status to check.
 
 ## Return Value
-The function returns ``true`` if the module's ``ModulePreinitialize`` function ran and returned a success status code, or if the module has no ``ModulePreinitialize`` function.
+The function returns ``true`` if the module's ``ModulePreinitialize`` function ran and returned a success status code.
+If the module doesn't have a ``ModuleInitialize`` function, this value is set to true after the function would have ran (had it existed).
 Otherwise, the function returns ``false``.

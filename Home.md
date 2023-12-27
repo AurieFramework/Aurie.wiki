@@ -18,14 +18,15 @@ To view API documentation, see the links below:
   - MmGetHookTrampoline
   - MmRemoveHook
 - Module Management
-  - MdMapImage
-  - MdIsImagePreinitialized
-  - MdIsImageInitialized
+  - [MdMapImage](https://github.com/AurieFramework/Aurie/wiki/API:-MdMapImage)
+  - [MdIsImagePreinitialized](https://github.com/AurieFramework/Aurie/wiki/API:-MdIsImagePreinitialized)
+  - [MdIsImageInitialized](https://github.com/AurieFramework/Aurie/wiki/API:-MdIsImageInitialized)
+  - [MdIsImageRuntimeLoaded](https://github.com/AurieFramework/Aurie/wiki/API:-MdIsImageRuntimeLoaded)
   - MdMapFolder
   - MdGetImageFilename
-  - MdUnmapImage
+  - [MdUnmapImage](https://github.com/AurieFramework/Aurie/wiki/API:-MdUnmapImage)
 - Object Manager
-  - ObCreateInterface
+  - [ObCreateInterface](https://github.com/AurieFramework/Aurie/wiki/API:-ObCreateInterface)
   - ObDestroyInterface
   - [ObGetInterface](https://github.com/AurieFramework/Aurie/wiki/API:-ObGetInterface)
 - PE Parser
@@ -34,3 +35,34 @@ To view API documentation, see the links below:
   - PpGetFrameworkRoutine
   - PpGetCurrentArchitecture
   - PpGetImageSubsystem
+---
+For internal API documentation, see the links below:
+> [!WARNING]
+> These functions may be altered or removed at any time without a major version increment. 
+>
+> **Use these functions at your own risk.**
+
+<details>
+    <summary>Internal functions</summary>
+
+- Memory Management
+  - MmpIsAllocatedMemory
+  - MmpSigscanRegion
+- Module Management
+  - MdpQueryModuleInformation
+  - MdpGetImagePath
+  - MdpGetImageFolder
+  - MdpGetNextModule
+  - MdpGetModuleBaseAddress
+  - MdpLookupModuleByPath
+- Object Manager
+  - ObpSetModuleOperationCallback
+  - ObpGetObjectType
+- PE Parser
+  - PpiFindModuleExportByName
+  - PpiQueryImageArchitecture
+  - PpiGetNtHeader
+  - PpiGetModuleSectionBounds
+  - PpiRvaToFileOffset
+
+</details>

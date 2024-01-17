@@ -4,4 +4,4 @@
 
 - In VC++ Directories => Include Directories, add ``$(ProjectDir)include;`` to include Aurie headers
 - Set C++ Standard to C++20
-- Debug only: Set /W3
+- Debug only: Set /WX-

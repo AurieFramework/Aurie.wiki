@@ -8,22 +8,22 @@ To view API documentation, see the links below:
 - Memory Management
   - [MmGetFrameworkVersion](https://github.com/AurieFramework/Aurie/wiki/API:-MmGetFrameworkVersion)
   - [MmAllocatePersistentMemory](https://github.com/AurieFramework/Aurie/wiki/API:-MmAllocatePersistentMemory)
-  - MmAllocateMemory
-  - MmFreePersistentMemory
-  - MmFreeMemory
+  - [MmAllocateMemory](https://github.com/AurieFramework/Aurie/wiki/API:-MmAllocateMemory)
+  - [MmFreePersistentMemory](https://github.com/AurieFramework/Aurie/wiki/API:-MmFreePersistentMemory)
+  - [MmFreeMemory](https://github.com/AurieFramework/Aurie/wiki/API:-MmFreeMemory)
   - [MmSigscanModule](https://github.com/AurieFramework/Aurie/wiki/API:-MmSigscanModule)
-  - MmSigscanRegion
+  - [MmSigscanRegion](https://github.com/AurieFramework/Aurie/wiki/API:-MmSigscanRegion)
   - [MmCreateHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateHook)
-  - MmHookExists
-  - MmGetHookTrampoline
-  - MmRemoveHook
+  - [MmHookExists](https://github.com/AurieFramework/Aurie/wiki/API:-MmHookExists)
+  - [MmGetHookTrampoline](https://github.com/AurieFramework/Aurie/wiki/API:-MmGetHookTrampoline)
+  - [MmRemoveHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmRemoveHook)
 - Module Management
   - [MdMapImage](https://github.com/AurieFramework/Aurie/wiki/API:-MdMapImage)
   - [MdIsImagePreinitialized](https://github.com/AurieFramework/Aurie/wiki/API:-MdIsImagePreinitialized)
   - [MdIsImageInitialized](https://github.com/AurieFramework/Aurie/wiki/API:-MdIsImageInitialized)
   - [MdIsImageRuntimeLoaded](https://github.com/AurieFramework/Aurie/wiki/API:-MdIsImageRuntimeLoaded)
-  - MdMapFolder
-  - MdGetImageFilename
+  - [MdMapFolder](https://github.com/AurieFramework/Aurie/wiki/API:-MdMapFolder)
+  - [MdGetImageFilename](https://github.com/AurieFramework/Aurie/wiki/API:-MdGetImageFilename)
   - [MdUnmapImage](https://github.com/AurieFramework/Aurie/wiki/API:-MdUnmapImage)
 - Object Manager
   - [ObCreateInterface](https://github.com/AurieFramework/Aurie/wiki/API:-ObCreateInterface)

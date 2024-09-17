@@ -48,6 +48,8 @@ For internal API documentation, see the links below:
 - Memory Management
   - MmpIsAllocatedMemory
   - MmpSigscanRegion
+  - MmpSetBreakpoint
+  - MmpUnsetBreakpoint
 - Module Management
   - MdpQueryModuleInformation
   - MdpGetImagePath

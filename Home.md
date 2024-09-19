@@ -27,14 +27,14 @@ To view API documentation, see the links below:
   - [MdUnmapImage](https://github.com/AurieFramework/Aurie/wiki/API:-MdUnmapImage)
 - Object Manager
   - [ObCreateInterface](https://github.com/AurieFramework/Aurie/wiki/API:-ObCreateInterface)
-  - ObDestroyInterface
+  - [ObDestroyInterface](https://github.com/AurieFramework/Aurie/wiki/API:-ObDestroyInterface)
   - [ObGetInterface](https://github.com/AurieFramework/Aurie/wiki/API:-ObGetInterface)
 - PE Parser
-  - PpQueryImageArchitecture
-  - PpFindFileExportByName
-  - PpGetFrameworkRoutine
-  - PpGetCurrentArchitecture
-  - PpGetImageSubsystem
+  - [PpQueryImageArchitecture](https://github.com/AurieFramework/Aurie/wiki/API:-PpQueryImageArchitecture)
+  - [PpFindFileExportByName](https://github.com/AurieFramework/Aurie/wiki/API:-PpFindFileExportByName)
+  - [PpGetFrameworkRoutine](https://github.com/AurieFramework/Aurie/wiki/API:-PpGetFrameworkRoutine)
+  - [PpGetCurrentArchitecture](https://github.com/AurieFramework/Aurie/wiki/API:-PpGetCurrentArchitecture)
+  - [PpGetImageSubsystem](https://github.com/AurieFramework/Aurie/wiki/API:-PpGetImageSubsystem)
 ---
 For internal API documentation, see the links below:
 > [!WARNING]

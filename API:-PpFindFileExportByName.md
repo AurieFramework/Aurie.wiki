@@ -20,3 +20,5 @@ The function returns ``0`` on failure, or returns the RVA from the image base fo
 
 ## Remarks
 Given that an RVA is returned instead of a file offset, plugins that operate with files on-disk may need to convert the RVA into a file offset via the ``PpiRvaToFileOffset`` internal function.
+
+Upon loading a PE file, you may use the offset returned by this function as an offset from the base address of the image.

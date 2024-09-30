@@ -1,4 +1,4 @@
-Atomically removes a hook previously created by [MmCreateHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateHook).
+Atomically removes a hook previously created by [MmCreateHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateHook) or [MmCreateMidfunctionHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateMidfunctionHook).
 
 ## Syntax
 ```cpp

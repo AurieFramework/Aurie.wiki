@@ -19,3 +19,8 @@ A unique case-sensitive name of the hook created by ``Module``.
 The function returns the base address of the trampoline. To use the trampoline as a way of calling the hooked function without triggering the hook, the caller should cast this value to a function pointer of the same type as the hooked function.
 
 Upon failure, a ``nullptr`` is returned. In such scenarios, callers should assume that the hook does not exist.
+
+## Remarks
+The ``MmGetHookTrampoline`` function is not designed with mid-function hooks (ie. hooks created by [MmCreateMidfunctionHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateMidfunctionHook)) with mind, as they do not use a traditional trampoline.
+
+Upon trying to invoke ``MmGetHookTrampoline`` with a ``HookIdentifier`` belonging to a mid-function hook, ``nullptr`` will always be returned.

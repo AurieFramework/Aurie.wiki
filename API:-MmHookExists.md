@@ -1,4 +1,4 @@
-Tests whether a named hook is set by a given module.
+Tests whether a named hook (inline or mid-function) is set by a given module.
 
 ## Syntax
 ```cpp

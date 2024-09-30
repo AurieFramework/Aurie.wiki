@@ -14,6 +14,7 @@ To view API documentation, see the links below:
   - [MmSigscanModule](https://github.com/AurieFramework/Aurie/wiki/API:-MmSigscanModule)
   - [MmSigscanRegion](https://github.com/AurieFramework/Aurie/wiki/API:-MmSigscanRegion)
   - [MmCreateHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateHook)
+  - [MmCreateMidfunctionHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmCreateMidfunctionHook)
   - [MmHookExists](https://github.com/AurieFramework/Aurie/wiki/API:-MmHookExists)
   - [MmGetHookTrampoline](https://github.com/AurieFramework/Aurie/wiki/API:-MmGetHookTrampoline)
   - [MmRemoveHook](https://github.com/AurieFramework/Aurie/wiki/API:-MmRemoveHook)

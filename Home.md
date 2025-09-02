@@ -1,6 +1,7 @@
 Welcome to the Aurie wiki!
 
-To get started, see the [installation guide](https://github.com/AurieFramework/Aurie/wiki/Installation-Guide).
+To get started, see the [installation guide](https://github.com/AurieFramework/Aurie/wiki/Installation-Guide).<br/>
+If you're looking to mod GameMaker games, you're probably looking for the [YYToolkit wiki](https://github.com/AurieFramework/YYToolkit/wiki).
 
 To view API documentation, see the links below:
 - Early Launch

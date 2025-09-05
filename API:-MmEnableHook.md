@@ -10,7 +10,7 @@ AurieStatus MmEnableHook(
 
 ## Parameters
 #### Module
-A pointer to the owner module of the hook. The hook is automatically removed and resources associated with it are freed once this module unloads. This pointer must be valid and point to a valid module.
+A pointer to the owner module of the hook.
 
 #### HookIdentifier
 A unique, case-sensitive name for the hook. The identifier can refer to any type of hook, so long as the owner module matches.

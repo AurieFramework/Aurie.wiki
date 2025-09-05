@@ -1,4 +1,4 @@
-Creates an inline hook to redirect function execution to your own 
+Redirects execution from a function pointed to by ``SourceFunction`` into a function of the same prototype pointed to by ``DestinationFunction`` after saving current processor state.
 
 ## Syntax
 ```cpp
@@ -26,7 +26,12 @@ A pointer to the beginning of the function to hook.
 A pointer to the beginning of the function, into which execution is redirected from ``SourceFunction``.
 
 #### Trampoline
-A pointer to a pointer-sized buffer, into which the address of the trampoline gets written. If this parameter is ``nullptr``, the address must be fetched by calling [MmGetHookTrampoline](https://github.com/AurieFramework/Aurie/wiki/API:-MmGetHookTrampoline)
+A pointer to a pointer-sized buffer, into which the address of the trampoline gets written. If this parameter is ``nullptr``, the address must be fetched by calling [MmGetHookTrampoline](https://github.com/AurieFramework/Aurie/wiki/API:-MmGetHookTrampoline).
 
 ## Return Value
-The function returns ``AURIE_SUCCESS`` on success, otherwise returns a matching error code. If the specified ``HookIdentifier`` is already in-use, the function returns ``AURIE_OBJECT_ALREADY_EXISTS``. If the hook can't be created due to memory constraints, the function returns ``AURIE_INSUFFICIENT_MEMORY``. If the hook cannot be instantiated, the function returns ``AURIE_INVALID_PARAMETER``. 
+| **Value** | **Description** |
+| --- | --- |
+| `AURIE_SUCCESS` | The operation completed successfully. |
+| `AURIE_OBJECT_ALREADY_EXISTS` | The specified ``HookIdentifier`` is already in use by an inline hook, unsafe hook, or midfunction hook. |
+| `AURIE_INSUFFICIENT_MEMORY` | The hook cannot be created due to memory constraints. |
+| `AURIE_INVALID_PARAMETER` | One of the parameters is invalid, and the hook cannot be instantiated. |
